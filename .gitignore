@@ -1,0 +1,10 @@
+*.exe
+wintun.dll
+tcpwire.ini
+*.lua
+.vscode/
+tcpwire.log
+tcpwire-notes-*.txt
+tcpwire-firewall.txt
+progress.txt
+*.bat
