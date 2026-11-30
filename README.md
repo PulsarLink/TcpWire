@@ -11,6 +11,10 @@
 4. Если теперь хост посмотрит ip того, кто подключился, то там будет 127.0.0.1.
 5. Профит. Получается, что "TCP-провод" натянут через интернет, и через него проходит UDP-трафик.
 
+## Download
+
+[Releases](https://github.com/PulsarLink/TcpWire/releases)
+
 ## Code signing policy
 
-Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org). See the [code signing policy](CODE_SIGNING_POLICY.md).
