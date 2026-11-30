@@ -9,7 +9,7 @@ Free code signing provided by [SignPath.io](https://signpath.io), certificate by
 
 ## Roles
 
-Single maintainer holding all roles (author, reviewer, approver): [@MarisKori](https://github.com/MarisKori). The approver manually approves every signing request. Multi-factor authentication is enabled on GitHub and SignPath.
+Single maintainer holding all roles (author, reviewer, approver): [@MarisKori](https://github.com/MarisKori). The approver manually approves every signing request. Multi-factor authentication is enabled on GitHub.
 
 ## Privacy
 
